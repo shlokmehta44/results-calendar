@@ -1,8 +1,7 @@
-Run at 10-Dec-2026 14:49 IST
+Run at 10-Dec-2026 23:30 IST
 NSE company list: 2646 companies
 F&O list: 218 stocks
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE RSS feed: 1 notices
-Calendar: 1 results dates, 1 of them upcoming; 1 new and 0 moved on this run
-  New:   COFORGE 22-Jan-2027
+NSE RSS feed: 9 notices
+Calendar: 1 results dates, 1 of them upcoming; 0 new and 0 moved on this run
