@@ -3,7 +3,7 @@ name: NSE results calendar
 
 on:
   schedule:
-    - cron: "30 16 * * *"   # every day at 10:00 pm India time (16:30 UTC)
+    - cron: "30 */3 * * *"   # every day at 10:00 pm India time (16:30 UTC)
   workflow_dispatch:        # adds a "Run workflow" button, for a test run
 
 permissions:
