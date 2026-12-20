@@ -1,17 +1,43 @@
 {
  "events": {
   "COFORGE|2026-12-31": {
-   "changed": "20261210T091951Z",
+   "changed": "20261220T131659Z",
    "company": "Coforge Limited",
    "date": "2027-01-22",
-   "detail": "",
+   "detail": "Coforge notice filed 5 December 2026",
    "filed": "",
    "first_seen": "20261210T091951Z",
    "link": "",
    "purpose": "Financial Results",
    "sequence": 0,
-   "source": "Added by hand (MANUAL list in the script)",
+   "source": "Company notice (added by Claude)",
    "symbol": "COFORGE"
+  },
+  "INFY|2026-12-31": {
+   "changed": "20261220T131659Z",
+   "company": "Infosys Limited",
+   "date": "2027-01-13",
+   "detail": "Infosys notice filed 15 December 2026: board meets on 12 and 13 January, results on 13 January",
+   "filed": "",
+   "first_seen": "20261220T131659Z",
+   "link": "",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "Company notice (added by Claude)",
+   "symbol": "INFY"
+  },
+  "ULTRACEMCO|2026-12-31": {
+   "changed": "20261220T131659Z",
+   "company": "UltraTech Cement Limited",
+   "date": "2027-01-18",
+   "detail": "UltraTech Cement notice filed 1 December 2026",
+   "filed": "",
+   "first_seen": "20261220T131659Z",
+   "link": "",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "Company notice (added by Claude)",
+   "symbol": "ULTRACEMCO"
   }
  },
  "fno": [
@@ -234,5 +260,6 @@
   "YESBANK",
   "ZYDUSLIFE"
  ],
- "updated": "20261220T072842Z"
+ "recent_notices": [],
+ "updated": "20261220T131659Z"
 }

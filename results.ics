@@ -10,13 +10,36 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:INFY-20261231@results-calendar
+DTSTAMP:20261220T131659Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:INFY results
+DESCRIPTION:Infosys Limited\nFinancial Results\nInfosys notice filed 15 Dec
+ ember 2026: board meets on 12 and 13 January\, results on 13 January\nSour
+ ce: Company notice (added by Claude)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ULTRACEMCO-20261231@results-calendar
+DTSTAMP:20261220T131659Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ULTRACEMCO results
+DESCRIPTION:UltraTech Cement Limited\nFinancial Results\nUltraTech Cement n
+ otice filed 1 December 2026\nSource: Company notice (added by Claude)
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:COFORGE-20261231@results-calendar
-DTSTAMP:20261210T091951Z
+DTSTAMP:20261220T131659Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:COFORGE results
-DESCRIPTION:Coforge Limited\nFinancial Results\nSource: Added by hand (MANU
- AL list in the script)
+DESCRIPTION:Coforge Limited\nFinancial Results\nCoforge notice filed 5 Dece
+ mber 2026\nSource: Company notice (added by Claude)
 SEQUENCE:0
 TRANSP:TRANSPARENT
 END:VEVENT
