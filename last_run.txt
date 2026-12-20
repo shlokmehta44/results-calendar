@@ -1,5 +1,5 @@
-Run at 21-Dec-2026 00:46 IST
-NSE company list: 2658 companies
+Run at 21-Dec-2026 03:43 IST
+NSE company list: 2668 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
