@@ -43,4 +43,19 @@ DESCRIPTION:Coforge Limited\nFinancial Results\nCoforge notice filed 5 Dece
 SEQUENCE:0
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:BIKAJI-20261231@results-calendar
+DTSTAMP:20261221T075410Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:BIKAJI results
+DESCRIPTION:Bikaji Foods International Limited\nBoard Meeting Intimation\nN
+ otice filed: 21-Dec-2026 13:09:27\nSource: NSE board meetings feed\nhttps:
+ //nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20521_WebXMLFil
+ e_20261221_130925165.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20521_
+ WebXMLFile_20261221_130925165.xml
+END:VEVENT
 END:VCALENDAR

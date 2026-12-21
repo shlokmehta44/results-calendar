@@ -1,5 +1,18 @@
 {
  "events": {
+  "BIKAJI|2026-12-31": {
+   "changed": "20261221T075410Z",
+   "company": "Bikaji Foods International Limited",
+   "date": "2027-01-28",
+   "detail": "",
+   "filed": "21-Dec-2026 13:09:27",
+   "first_seen": "20261221T075410Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20521_WebXMLFile_20261221_130925165.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "BIKAJI"
+  },
   "COFORGE|2026-12-31": {
    "changed": "20261220T131659Z",
    "company": "Coforge Limited",
@@ -260,6 +273,52 @@
   "YESBANK",
   "ZYDUSLIFE"
  ],
- "recent_notices": [],
- "updated": "20261221T042925Z"
+ "recent_notices": [
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261221T075410Z",
+   "source": "NSE board meetings feed",
+   "symbol": "BIKAJI",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Financial Results/Other business matters",
+   "seen": "20261221T075410Z",
+   "source": "NSE board meetings feed",
+   "symbol": "BIKAJI",
+   "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2027-01-04",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261221T075410Z",
+   "source": "NSE board meetings feed",
+   "symbol": "PATANJALI",
+   "why": "same meeting is for something other than results"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "BIKAJI FOODS INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to consider a",
+   "seen": "20261221T075410Z",
+   "source": "NSE announcements feed",
+   "symbol": "BIKAJI",
+   "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2027-01-04",
+   "purpose": "Patanjali Foods Limited has informed the Exchange about Board Meeting to be held on 04-Jan-2027 to consider Buyback. |SU",
+   "seen": "20261221T075410Z",
+   "source": "NSE announcements feed",
+   "symbol": "PATANJALI",
+   "why": "not a results meeting (Patanjali Foods Limited has informed the Exchange about Boar)"
+  }
+ ],
+ "updated": "20261221T075410Z"
 }
