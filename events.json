@@ -13,6 +13,19 @@
    "source": "NSE board meetings feed",
    "symbol": "BIKAJI"
   },
+  "CIPLA|2026-12-31": {
+   "changed": "20261221T133647Z",
+   "company": "Cipla Limited",
+   "date": "2027-01-22",
+   "detail": "",
+   "filed": "21-Dec-2026 18:47:59",
+   "first_seen": "20261221T133647Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_792_WebXMLFile_20261221_184756928.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "CIPLA"
+  },
   "COFORGE|2026-12-31": {
    "changed": "20261220T131659Z",
    "company": "Coforge Limited",
@@ -25,6 +38,32 @@
    "sequence": 0,
    "source": "Company notice (added by Claude)",
    "symbol": "COFORGE"
+  },
+  "HCLTECH|2026-12-31": {
+   "changed": "20261221T133647Z",
+   "company": "HCL Technologies Limited",
+   "date": "2027-01-12",
+   "detail": "",
+   "filed": "21-Dec-2026 18:45:32",
+   "first_seen": "20261221T133647Z",
+   "link": "https://nsearchives.nseindia.com/corporate/HCLTECH_21122026183533_BoardMeetingIntimation.pdf",
+   "purpose": "Financial Results/Dividend",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "HCLTECH"
+  },
+  "HDFCBANK|2026-12-31": {
+   "changed": "20261221T133647Z",
+   "company": "HDFC Bank Limited",
+   "date": "2027-01-16",
+   "detail": "",
+   "filed": "21-Dec-2026 17:07:52",
+   "first_seen": "20261221T133647Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_797_WebXMLFile_20261221_170750763.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "HDFCBANK"
   },
   "INFY|2026-12-31": {
    "changed": "20261220T131659Z",
@@ -318,7 +357,97 @@
    "source": "NSE announcements feed",
    "symbol": "PATANJALI",
    "why": "not a results meeting (Patanjali Foods Limited has informed the Exchange about Boar)"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-22",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "CIPLA",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "Financial Results/Dividend",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HCLTECH",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-22",
+   "purpose": "Financial Results",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "CIPLA",
+   "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2026-12-24",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "RVNL",
+   "why": "same meeting is for something other than results"
+  },
+  {
+   "accepted": false,
+   "date": "2026-12-24",
+   "purpose": "Dividend",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "RVNL",
+   "why": "not a results meeting (Dividend)"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HDFCBANK",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Financial Results",
+   "seen": "20261221T133647Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HDFCBANK",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-22",
+   "purpose": "CIPLA LIMITED has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve",
+   "seen": "20261221T133647Z",
+   "source": "NSE announcements feed",
+   "symbol": "CIPLA",
+   "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2026-12-24",
+   "purpose": "Rail Vikas Nigam Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Dividend. |",
+   "seen": "20261221T133647Z",
+   "source": "NSE announcements feed",
+   "symbol": "RVNL",
+   "why": "not a results meeting (Rail Vikas Nigam Limited has informed the Exchange about Boa)"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and app",
+   "seen": "20261221T133647Z",
+   "source": "NSE announcements feed",
+   "symbol": "HDFCBANK",
+   "why": "results meeting"
   }
  ],
- "updated": "20261221T102518Z"
+ "updated": "20261221T133647Z"
 }
