@@ -15,14 +15,14 @@ DTSTAMP:20261221T133647Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:HCLTECH results
-DESCRIPTION:HCL Technologies Limited\nFinancial Results/Dividend\nNotice fi
- led: 21-Dec-2026 18:45:32\nSource: NSE board meetings feed\nhttps://nsearc
- hives.nseindia.com/corporate/HCLTECH_21122026183533_BoardMeetingIntimation
- .pdf
+DESCRIPTION:HCL Technologies Limited\nBoard Meeting Intimation\nNotice file
+ d: 21-Dec-2026 19:25:04\nSource: NSE board meetings feed\nhttps://nsearchi
+ ves.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1828_WebXMLFile_20261221_
+ 192502500.xml
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.com/corporate/HCLTECH_21122026183533_Board
- MeetingIntimation.pdf
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1828_W
+ ebXMLFile_20261221_192502500.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:INFY-20261231@results-calendar
