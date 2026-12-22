@@ -37,6 +37,21 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:AXISBANK-20261231@results-calendar
+DTSTAMP:20261222T101901Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AXISBANK results
+DESCRIPTION:Axis Bank Limited\nBoard Meeting Intimation\nNotice filed: 22-D
+ ec-2026 15:05:20\nSource: NSE board meetings feed\nhttps://nsearchives.nse
+ india.com/corporate/xbrl/PRIOR_INTIMATION_1693_WebXMLFile_20261222_1505179
+ 11.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1693_W
+ ebXMLFile_20261222_150517911.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:HDFCBANK-20261231@results-calendar
 DTSTAMP:20261221T133647Z
 DTSTART;VALUE=DATE:20270116
@@ -109,13 +124,13 @@ DTSTAMP:20261222T074239Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:M&M results
-DESCRIPTION:Mahindra & Mahindra Limited\nFinancial Results/Other business m
- atters\nNotice filed: 22-Dec-2026 11:41:16\nSource: NSE board meetings fee
- d\nhttps://nsearchives.nseindia.com/corporate/ferozebaria_22122026114021_S
- EIntimationBoardMeeting02022027.pdf
+DESCRIPTION:Mahindra & Mahindra Limited\nBoard Meeting Intimation\nNotice f
+ iled: 22-Dec-2026 13:34:52\nSource: NSE board meetings feed\nhttps://nsear
+ chives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_679_WebXMLFile_2026122
+ 2_133450584.xml
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.com/corporate/ferozebaria_22122026114021_S
- EIntimationBoardMeeting02022027.pdf
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_679_We
+ bXMLFile_20261222_133450584.xml
 END:VEVENT
 END:VCALENDAR

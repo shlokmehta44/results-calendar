@@ -1,5 +1,18 @@
 {
  "events": {
+  "AXISBANK|2026-12-31": {
+   "changed": "20261222T101901Z",
+   "company": "Axis Bank Limited",
+   "date": "2027-01-16",
+   "detail": "",
+   "filed": "22-Dec-2026 15:05:20",
+   "first_seen": "20261222T101901Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1693_WebXMLFile_20261222_150517911.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "AXISBANK"
+  },
   "BIKAJI|2026-12-31": {
    "changed": "20261221T075410Z",
    "company": "Bikaji Foods International Limited",
@@ -83,10 +96,10 @@
    "company": "Mahindra & Mahindra Limited",
    "date": "2027-02-02",
    "detail": "",
-   "filed": "22-Dec-2026 11:41:16",
+   "filed": "22-Dec-2026 13:34:52",
    "first_seen": "20261222T074239Z",
-   "link": "https://nsearchives.nseindia.com/corporate/ferozebaria_22122026114021_SEIntimationBoardMeeting02022027.pdf",
-   "purpose": "Financial Results/Other business matters",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_679_WebXMLFile_20261222_133450584.xml",
+   "purpose": "Board Meeting Intimation",
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "M&M"
@@ -487,7 +500,52 @@
    "source": "NSE board meetings feed",
    "symbol": "M&M",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T101901Z",
+   "source": "NSE board meetings feed",
+   "symbol": "AXISBANK",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Financial Results",
+   "seen": "20261222T101901Z",
+   "source": "NSE board meetings feed",
+   "symbol": "AXISBANK",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-02",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T101901Z",
+   "source": "NSE board meetings feed",
+   "symbol": "M&M",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Axis Bank Limited has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and app",
+   "seen": "20261222T101901Z",
+   "source": "NSE announcements feed",
+   "symbol": "AXISBANK",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-02",
+   "purpose": "MAHINDRA & MAHINDRA LIMITED has informed the Exchange about Board Meeting to be held on 02-Feb-2027 to consider and appr",
+   "seen": "20261222T101901Z",
+   "source": "NSE announcements feed",
+   "symbol": "M&M",
+   "why": "results meeting"
   }
  ],
- "updated": "20261222T074239Z"
+ "updated": "20261222T101901Z"
 }

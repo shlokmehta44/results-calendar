@@ -1,12 +1,17 @@
-Run at 22-Dec-2026 13:12 IST
+Run at 22-Dec-2026 15:49 IST
 NSE company list: 2657 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 3 notices, 3 matched to an NSE symbol
-NSE announcements feed: 1 notices, 1 matched to an NSE symbol
-Calendar: 8 results dates, 8 of them upcoming; 1 new and 0 moved on this run
-  New:   M&M 02-Feb-2027
+NSE board meetings feed: 15 notices, 13 matched to an NSE symbol
+NSE announcements feed: 8 notices, 7 matched to an NSE symbol
+Calendar: 9 results dates, 9 of them upcoming; 1 new and 0 moved on this run
+  New:   AXISBANK 16-Jan-2027
 Notices seen for tracked companies on this run:
+  AXISBANK, meeting 16-Jan-2027 (NSE announcements feed): added or kept
+  AXISBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
+  AXISBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
+  M&M, meeting 02-Feb-2027 (NSE announcements feed): added or kept
+  M&M, meeting 02-Feb-2027 (NSE board meetings feed): added or kept
   M&M, meeting 02-Feb-2027 (NSE board meetings feed): added or kept
