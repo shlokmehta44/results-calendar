@@ -52,6 +52,19 @@
    "source": "Company notice (added by Claude)",
    "symbol": "COFORGE"
   },
+  "DRREDDY|2026-12-31": {
+   "changed": "20261222T133440Z",
+   "company": "Dr. Reddy's Laboratories Limited",
+   "date": "2027-01-21",
+   "detail": "",
+   "filed": "22-Dec-2026 17:59:50",
+   "first_seen": "20261222T133440Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_251_WebXMLFile_20261222_175948325.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "DRREDDY"
+  },
   "HCLTECH|2026-12-31": {
    "changed": "20261221T133647Z",
    "company": "HCL Technologies Limited",
@@ -77,6 +90,45 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "HDFCBANK"
+  },
+  "HINDALCO|2026-12-31": {
+   "changed": "20261222T133440Z",
+   "company": "Hindalco Industries Limited",
+   "date": "2027-02-12",
+   "detail": "",
+   "filed": "22-Dec-2026 17:31:28",
+   "first_seen": "20261222T133440Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1230_WebXMLFile_20261222_173126404.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "HINDALCO"
+  },
+  "ICICIBANK|2026-12-31": {
+   "changed": "20261222T133440Z",
+   "company": "ICICI Bank Limited",
+   "date": "2027-01-16",
+   "detail": "",
+   "filed": "22-Dec-2026 16:38:42",
+   "first_seen": "20261222T133440Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1606_WebXMLFile_20261222_163840030.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ICICIBANK"
+  },
+  "INDUSINDBK|2026-12-31": {
+   "changed": "20261222T133440Z",
+   "company": "IndusInd Bank Limited",
+   "date": "2027-01-23",
+   "detail": "",
+   "filed": "22-Dec-2026 16:44:35",
+   "first_seen": "20261222T133440Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1656_WebXMLFile_20261222_164433236.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "INDUSINDBK"
   },
   "INFY|2026-12-31": {
    "changed": "20261220T131659Z",
@@ -545,7 +597,133 @@
    "source": "NSE announcements feed",
    "symbol": "M&M",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "DRREDDY",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Financial Results",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "DRREDDY",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-12",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HINDALCO",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-12",
+   "purpose": "Financial Results",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HINDALCO",
+   "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2026-12-25",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GRASIM",
+   "why": "same meeting is for something other than results"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-23",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "INDUSINDBK",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-23",
+   "purpose": "Financial Results",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "INDUSINDBK",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ICICIBANK",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "Financial Results",
+   "seen": "20261222T133440Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ICICIBANK",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Dr. Reddy's Laboratories Limited has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia c",
+   "seen": "20261222T133440Z",
+   "source": "NSE announcements feed",
+   "symbol": "DRREDDY",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-12",
+   "purpose": "HINDALCO INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 12-Feb-2027 to inter-alia consid",
+   "seen": "20261222T133440Z",
+   "source": "NSE announcements feed",
+   "symbol": "HINDALCO",
+   "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2026-12-25",
+   "purpose": "Grasim Industries Limited has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to consider Fund raisi",
+   "seen": "20261222T133440Z",
+   "source": "NSE announcements feed",
+   "symbol": "GRASIM",
+   "why": "not a results meeting (Grasim Industries Limited has informed the Exchange about Bo)"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-23",
+   "purpose": "INDUSIND BANK LIMITED has informed the Exchange about Board Meeting to be held on 23-Jan-2027 to inter-alia consider and",
+   "seen": "20261222T133440Z",
+   "source": "NSE announcements feed",
+   "symbol": "INDUSINDBK",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-16",
+   "purpose": "ICICI BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and ap",
+   "seen": "20261222T133440Z",
+   "source": "NSE announcements feed",
+   "symbol": "ICICIBANK",
+   "why": "results meeting"
   }
  ],
- "updated": "20261222T101901Z"
+ "updated": "20261222T133440Z"
 }

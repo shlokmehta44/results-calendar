@@ -1,17 +1,34 @@
-Run at 22-Dec-2026 15:49 IST
+Run at 22-Dec-2026 19:04 IST
 NSE company list: 2657 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 15 notices, 13 matched to an NSE symbol
-NSE announcements feed: 8 notices, 7 matched to an NSE symbol
-Calendar: 9 results dates, 9 of them upcoming; 1 new and 0 moved on this run
-  New:   AXISBANK 16-Jan-2027
+NSE board meetings feed: 43 notices, 35 matched to an NSE symbol
+NSE announcements feed: 23 notices, 19 matched to an NSE symbol
+Calendar: 13 results dates, 13 of them upcoming; 4 new and 0 moved on this run
+  New:   ICICIBANK 16-Jan-2027
+  New:   DRREDDY 21-Jan-2027
+  New:   INDUSINDBK 23-Jan-2027
+  New:   HINDALCO 12-Feb-2027
 Notices seen for tracked companies on this run:
   AXISBANK, meeting 16-Jan-2027 (NSE announcements feed): added or kept
   AXISBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
   AXISBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
+  DRREDDY, meeting 21-Jan-2027 (NSE announcements feed): added or kept
+  DRREDDY, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
+  DRREDDY, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
+  GRASIM, meeting 25-Dec-2026 (NSE announcements feed): skipped, not a results meeting (Grasim Industries Limited has informed the Exchange about Bo)
+  GRASIM, meeting 25-Dec-2026 (NSE board meetings feed): skipped, same meeting is for something other than results
+  HINDALCO, meeting 12-Feb-2027 (NSE announcements feed): added or kept
+  HINDALCO, meeting 12-Feb-2027 (NSE board meetings feed): added or kept
+  HINDALCO, meeting 12-Feb-2027 (NSE board meetings feed): added or kept
+  ICICIBANK, meeting 16-Jan-2027 (NSE announcements feed): added or kept
+  ICICIBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
+  ICICIBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
+  INDUSINDBK, meeting 23-Jan-2027 (NSE announcements feed): added or kept
+  INDUSINDBK, meeting 23-Jan-2027 (NSE board meetings feed): added or kept
+  INDUSINDBK, meeting 23-Jan-2027 (NSE board meetings feed): added or kept
   M&M, meeting 02-Feb-2027 (NSE announcements feed): added or kept
   M&M, meeting 02-Feb-2027 (NSE board meetings feed): added or kept
   M&M, meeting 02-Feb-2027 (NSE board meetings feed): added or kept

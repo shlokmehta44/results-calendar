@@ -67,6 +67,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_797_We
  bXMLFile_20261221_170750763.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:ICICIBANK-20261231@results-calendar
+DTSTAMP:20261222T133440Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ICICIBANK results
+DESCRIPTION:ICICI Bank Limited\nBoard Meeting Intimation\nNotice filed: 22-
+ Dec-2026 16:38:42\nSource: NSE board meetings feed\nhttps://nsearchives.ns
+ eindia.com/corporate/xbrl/PRIOR_INTIMATION_1606_WebXMLFile_20261222_163840
+ 030.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1606_W
+ ebXMLFile_20261222_163840030.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:ULTRACEMCO-20261231@results-calendar
 DTSTAMP:20261220T131659Z
 DTSTART;VALUE=DATE:20270118
@@ -76,6 +91,21 @@ DESCRIPTION:UltraTech Cement Limited\nFinancial Results\nUltraTech Cement n
  otice filed 1 December 2026\nSource: Company notice (added by Claude)
 SEQUENCE:0
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:DRREDDY-20261231@results-calendar
+DTSTAMP:20261222T133440Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:DRREDDY results
+DESCRIPTION:Dr. Reddy's Laboratories Limited\nBoard Meeting Intimation\nNot
+ ice filed: 22-Dec-2026 17:59:50\nSource: NSE board meetings feed\nhttps://
+ nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_251_WebXMLFile_20
+ 261222_175948325.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_251_We
+ bXMLFile_20261222_175948325.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:CIPLA-20261231@results-calendar
@@ -102,6 +132,21 @@ DESCRIPTION:Coforge Limited\nFinancial Results\nCoforge notice filed 5 Dece
  mber 2026\nSource: Company notice (added by Claude)
 SEQUENCE:0
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:INDUSINDBK-20261231@results-calendar
+DTSTAMP:20261222T133440Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:INDUSINDBK results
+DESCRIPTION:IndusInd Bank Limited\nBoard Meeting Intimation\nNotice filed: 
+ 22-Dec-2026 16:44:35\nSource: NSE board meetings feed\nhttps://nsearchives
+ .nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1656_WebXMLFile_20261222_164
+ 433236.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1656_W
+ ebXMLFile_20261222_164433236.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:BIKAJI-20261231@results-calendar
@@ -132,5 +177,20 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_679_We
  bXMLFile_20261222_133450584.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:HINDALCO-20261231@results-calendar
+DTSTAMP:20261222T133440Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:HINDALCO results
+DESCRIPTION:Hindalco Industries Limited\nBoard Meeting Intimation\nNotice f
+ iled: 22-Dec-2026 17:31:28\nSource: NSE board meetings feed\nhttps://nsear
+ chives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1230_WebXMLFile_202612
+ 22_173126404.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1230_W
+ ebXMLFile_20261222_173126404.xml
 END:VEVENT
 END:VCALENDAR
