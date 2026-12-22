@@ -103,4 +103,19 @@ TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20521_
  WebXMLFile_20261221_130925165.xml
 END:VEVENT
+BEGIN:VEVENT
+UID:M_M-20261231@results-calendar
+DTSTAMP:20261222T074239Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:M&M results
+DESCRIPTION:Mahindra & Mahindra Limited\nFinancial Results/Other business m
+ atters\nNotice filed: 22-Dec-2026 11:41:16\nSource: NSE board meetings fee
+ d\nhttps://nsearchives.nseindia.com/corporate/ferozebaria_22122026114021_S
+ EIntimationBoardMeeting02022027.pdf
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/ferozebaria_22122026114021_S
+ EIntimationBoardMeeting02022027.pdf
+END:VEVENT
 END:VCALENDAR

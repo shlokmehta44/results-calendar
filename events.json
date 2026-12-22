@@ -78,6 +78,19 @@
    "source": "Company notice (added by Claude)",
    "symbol": "INFY"
   },
+  "M&M|2026-12-31": {
+   "changed": "20261222T074239Z",
+   "company": "Mahindra & Mahindra Limited",
+   "date": "2027-02-02",
+   "detail": "",
+   "filed": "22-Dec-2026 11:41:16",
+   "first_seen": "20261222T074239Z",
+   "link": "https://nsearchives.nseindia.com/corporate/ferozebaria_22122026114021_SEIntimationBoardMeeting02022027.pdf",
+   "purpose": "Financial Results/Other business matters",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "M&M"
+  },
   "ULTRACEMCO|2026-12-31": {
    "changed": "20261220T131659Z",
    "company": "UltraTech Cement Limited",
@@ -465,7 +478,16 @@
    "source": "NSE announcements feed",
    "symbol": "HCLTECH",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-02",
+   "purpose": "Financial Results/Other business matters",
+   "seen": "20261222T074239Z",
+   "source": "NSE board meetings feed",
+   "symbol": "M&M",
+   "why": "results meeting"
   }
  ],
- "updated": "20261222T042229Z"
+ "updated": "20261222T074239Z"
 }
