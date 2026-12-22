@@ -1,30 +1,9 @@
-Run at 22-Dec-2026 21:51 IST
-NSE company list: 2657 companies
+Run at 23-Dec-2026 03:39 IST
+NSE company list: 2659 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 50 notices, 42 matched to an NSE symbol
-NSE announcements feed: 27 notices, 23 matched to an NSE symbol
+NSE board meetings feed: 0 notices, 0 matched to an NSE symbol
+NSE announcements feed: 0 notices, 0 matched to an NSE symbol
 Calendar: 13 results dates, 13 of them upcoming; 0 new and 0 moved on this run
-Notices seen for tracked companies on this run:
-  AXISBANK, meeting 16-Jan-2027 (NSE announcements feed): added or kept
-  AXISBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
-  AXISBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
-  DRREDDY, meeting 21-Jan-2027 (NSE announcements feed): added or kept
-  DRREDDY, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
-  DRREDDY, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
-  GRASIM, meeting 25-Dec-2026 (NSE announcements feed): skipped, not a results meeting (Grasim Industries Limited has informed the Exchange about Bo)
-  GRASIM, meeting 25-Dec-2026 (NSE board meetings feed): skipped, same meeting is for something other than results
-  HINDALCO, meeting 12-Feb-2027 (NSE announcements feed): added or kept
-  HINDALCO, meeting 12-Feb-2027 (NSE board meetings feed): added or kept
-  HINDALCO, meeting 12-Feb-2027 (NSE board meetings feed): added or kept
-  ICICIBANK, meeting 16-Jan-2027 (NSE announcements feed): added or kept
-  ICICIBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
-  ICICIBANK, meeting 16-Jan-2027 (NSE board meetings feed): added or kept
-  INDUSINDBK, meeting 23-Jan-2027 (NSE announcements feed): added or kept
-  INDUSINDBK, meeting 23-Jan-2027 (NSE board meetings feed): added or kept
-  INDUSINDBK, meeting 23-Jan-2027 (NSE board meetings feed): added or kept
-  M&M, meeting 02-Feb-2027 (NSE announcements feed): added or kept
-  M&M, meeting 02-Feb-2027 (NSE board meetings feed): added or kept
-  M&M, meeting 02-Feb-2027 (NSE board meetings feed): added or kept
