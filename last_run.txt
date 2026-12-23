@@ -1,16 +1,12 @@
-Run at 23-Dec-2026 19:03 IST
+Run at 23-Dec-2026 21:50 IST
 NSE company list: 2659 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 32 notices, 27 matched to an NSE symbol
-NSE announcements feed: 16 notices, 14 matched to an NSE symbol
-Calendar: 20 results dates, 20 of them upcoming; 4 new and 0 moved on this run
-  New:   TCS 12-Jan-2027
-  New:   ICICIGI 13-Jan-2027
-  New:   NAVINFLUOR 28-Jan-2027
-  New:   NESTLEIND 29-Jan-2027
+NSE board meetings feed: 34 notices, 27 matched to an NSE symbol
+NSE announcements feed: 17 notices, 14 matched to an NSE symbol
+Calendar: 20 results dates, 20 of them upcoming; 0 new and 0 moved on this run
 Notices seen for tracked companies on this run:
   CAMS, meeting 25-Jan-2027 (NSE announcements feed): added or kept
   CAMS, meeting 25-Jan-2027 (NSE board meetings feed): added or kept
