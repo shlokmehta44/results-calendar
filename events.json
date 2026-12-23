@@ -52,6 +52,19 @@
    "source": "Company notice (added by Claude)",
    "symbol": "COFORGE"
   },
+  "DABUR|2026-12-31": {
+   "changed": "20261223T074222Z",
+   "company": "Dabur India Limited",
+   "date": "2027-01-29",
+   "detail": "",
+   "filed": "23-Dec-2026 09:59:25",
+   "first_seen": "20261223T074222Z",
+   "link": "https://nsearchives.nseindia.com/corporate/DABURA_23122026095855_BM_Intimation.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "DABUR"
+  },
   "DRREDDY|2026-12-31": {
    "changed": "20261222T133440Z",
    "company": "Dr. Reddy's Laboratories Limited",
@@ -64,6 +77,19 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "DRREDDY"
+  },
+  "GMBREW|2026-12-31": {
+   "changed": "20261223T074222Z",
+   "company": "GM Breweries Limited",
+   "date": "2027-01-12",
+   "detail": "",
+   "filed": "23-Dec-2026 12:01:38",
+   "first_seen": "20261223T074222Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_806_WebXMLFile_20261223_120136854.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "GMBREW"
   },
   "HCLTECH|2026-12-31": {
    "changed": "20261221T133647Z",
@@ -723,7 +749,34 @@
    "source": "NSE announcements feed",
    "symbol": "ICICIBANK",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T074222Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GMBREW",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Financial Results",
+   "seen": "20261223T074222Z",
+   "source": "NSE board meetings feed",
+   "symbol": "DABUR",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "GM BREWERIES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to inter-alia consider and ",
+   "seen": "20261223T074222Z",
+   "source": "NSE announcements feed",
+   "symbol": "GMBREW",
+   "why": "results meeting"
   }
  ],
- "updated": "20261223T042342Z"
+ "updated": "20261223T074222Z"
 }
