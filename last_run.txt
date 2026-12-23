@@ -1,15 +1,19 @@
-Run at 23-Dec-2026 13:12 IST
+Run at 23-Dec-2026 15:49 IST
 NSE company list: 2659 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 4 notices, 4 matched to an NSE symbol
-NSE announcements feed: 2 notices, 2 matched to an NSE symbol
-Calendar: 15 results dates, 15 of them upcoming; 2 new and 0 moved on this run
-  New:   GMBREW 12-Jan-2027
-  New:   DABUR 29-Jan-2027
+NSE board meetings feed: 12 notices, 11 matched to an NSE symbol
+NSE announcements feed: 6 notices, 6 matched to an NSE symbol
+Calendar: 16 results dates, 16 of them upcoming; 1 new and 0 moved on this run
+  New:   CAMS 25-Jan-2027
 Notices seen for tracked companies on this run:
+  CAMS, meeting 25-Jan-2027 (NSE announcements feed): added or kept
+  CAMS, meeting 25-Jan-2027 (NSE board meetings feed): added or kept
+  CAMS, meeting 25-Jan-2027 (NSE board meetings feed): added or kept
+  DABUR, meeting 29-Jan-2027 (NSE announcements feed): added or kept
+  DABUR, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
   DABUR, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
   GMBREW, meeting 12-Jan-2027 (NSE announcements feed): added or kept
   GMBREW, meeting 12-Jan-2027 (NSE board meetings feed): added or kept

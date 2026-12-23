@@ -26,6 +26,19 @@
    "source": "NSE board meetings feed",
    "symbol": "BIKAJI"
   },
+  "CAMS|2026-12-31": {
+   "changed": "20261223T101907Z",
+   "company": "Computer Age Management Services Limited",
+   "date": "2027-01-25",
+   "detail": "",
+   "filed": "23-Dec-2026 14:42:33",
+   "first_seen": "20261223T101907Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_18776_WebXMLFile_20261223_144230960.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "CAMS"
+  },
   "CIPLA|2026-12-31": {
    "changed": "20261221T133647Z",
    "company": "Cipla Limited",
@@ -57,10 +70,10 @@
    "company": "Dabur India Limited",
    "date": "2027-01-29",
    "detail": "",
-   "filed": "23-Dec-2026 09:59:25",
+   "filed": "23-Dec-2026 14:51:05",
    "first_seen": "20261223T074222Z",
-   "link": "https://nsearchives.nseindia.com/corporate/DABURA_23122026095855_BM_Intimation.pdf",
-   "purpose": "Financial Results",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_787_WebXMLFile_20261223_145102978.xml",
+   "purpose": "Board Meeting Intimation",
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "DABUR"
@@ -776,7 +789,52 @@
    "source": "NSE announcements feed",
    "symbol": "GMBREW",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T101907Z",
+   "source": "NSE board meetings feed",
+   "symbol": "DABUR",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-25",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T101907Z",
+   "source": "NSE board meetings feed",
+   "symbol": "CAMS",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-25",
+   "purpose": "Financial Results/Dividend",
+   "seen": "20261223T101907Z",
+   "source": "NSE board meetings feed",
+   "symbol": "CAMS",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Dabur India Limited has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and a",
+   "seen": "20261223T101907Z",
+   "source": "NSE announcements feed",
+   "symbol": "DABUR",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-25",
+   "purpose": "Computer Age Management Services Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to cons",
+   "seen": "20261223T101907Z",
+   "source": "NSE announcements feed",
+   "symbol": "CAMS",
+   "why": "results meeting"
   }
  ],
- "updated": "20261223T074222Z"
+ "updated": "20261223T101907Z"
 }

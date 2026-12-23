@@ -164,6 +164,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1656_W
  ebXMLFile_20261222_164433236.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:CAMS-20261231@results-calendar
+DTSTAMP:20261223T101907Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:CAMS results
+DESCRIPTION:Computer Age Management Services Limited\nBoard Meeting Intimat
+ ion\nNotice filed: 23-Dec-2026 14:42:33\nSource: NSE board meetings feed\n
+ https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_18776_Web
+ XMLFile_20261223_144230960.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_18776_
+ WebXMLFile_20261223_144230960.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:BIKAJI-20261231@results-calendar
 DTSTAMP:20261221T075410Z
 DTSTART;VALUE=DATE:20270128
@@ -184,13 +199,14 @@ DTSTAMP:20261223T074222Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:DABUR results
-DESCRIPTION:Dabur India Limited\nFinancial Results\nNotice filed: 23-Dec-20
- 26 09:59:25\nSource: NSE board meetings feed\nhttps://nsearchives.nseindia
- .com/corporate/DABURA_23122026095855_BM_Intimation.pdf
+DESCRIPTION:Dabur India Limited\nBoard Meeting Intimation\nNotice filed: 23
+ -Dec-2026 14:51:05\nSource: NSE board meetings feed\nhttps://nsearchives.n
+ seindia.com/corporate/xbrl/PRIOR_INTIMATION_787_WebXMLFile_20261223_145102
+ 978.xml
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.com/corporate/DABURA_23122026095855_BM_Int
- imation.pdf
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_787_We
+ bXMLFile_20261223_145102978.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:M_M-20261231@results-calendar
