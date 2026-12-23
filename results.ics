@@ -15,14 +15,13 @@ DTSTAMP:20261223T074222Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:GMBREW results
-DESCRIPTION:GM Breweries Limited\nBoard Meeting Intimation\nNotice filed: 2
- 3-Dec-2026 12:01:38\nSource: NSE board meetings feed\nhttps://nsearchives.
- nseindia.com/corporate/xbrl/PRIOR_INTIMATION_806_WebXMLFile_20261223_12013
- 6854.xml
+DESCRIPTION:GM Breweries Limited\nFinancial Results\nNotice filed: 23-Dec-2
+ 026 16:03:07\nSource: NSE board meetings feed\nhttps://nsearchives.nseindi
+ a.com/corporate/sab65d_23122026160218_Notice_Board_Meeting.pdf
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_806_We
- bXMLFile_20261223_120136854.xml
+URL:https://nsearchives.nseindia.com/corporate/sab65d_23122026160218_Notice
+ _Board_Meeting.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:HCLTECH-20261231@results-calendar
@@ -38,6 +37,36 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1828_W
  ebXMLFile_20261221_192502500.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:TCS-20261231@results-calendar
+DTSTAMP:20261223T133353Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:TCS results
+DESCRIPTION:Tata Consultancy Services Limited\nBoard Meeting Intimation\nNo
+ tice filed: 23-Dec-2026 17:20:06\nSource: NSE board meetings feed\nhttps:/
+ /nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2212_WebXMLFile_
+ 20261223_172003476.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2212_W
+ ebXMLFile_20261223_172003476.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:ICICIGI-20261231@results-calendar
+DTSTAMP:20261223T133353Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICICIGI results
+DESCRIPTION:ICICI Lombard General Insurance Company Limited\nBoard Meeting 
+ Intimation\nNotice filed: 23-Dec-2026 16:26:18\nSource: NSE board meetings
+  feed\nhttps://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15
+ 479_WebXMLFile_20261223_162616841.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15479_
+ WebXMLFile_20261223_162616841.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:INFY-20261231@results-calendar
@@ -194,6 +223,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20521_
  WebXMLFile_20261221_130925165.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:NAVINFLUOR-20261231@results-calendar
+DTSTAMP:20261223T133353Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:NAVINFLUOR results
+DESCRIPTION:Navin Fluorine International Limited\nFinancial Results\nNotice
+  filed: 23-Dec-2026 17:32:04\nSource: NSE board meetings feed\nhttps://nse
+ archives.nseindia.com/corporate/NAVINFLUOR_23122026173114_BoardMeetingInti
+ mationDec2026.pdf
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/NAVINFLUOR_23122026173114_Bo
+ ardMeetingIntimationDec2026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:DABUR-20261231@results-calendar
 DTSTAMP:20261223T074222Z
 DTSTART;VALUE=DATE:20270129
@@ -207,6 +251,21 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_787_We
  bXMLFile_20261223_145102978.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:NESTLEIND-20261231@results-calendar
+DTSTAMP:20261223T133353Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:NESTLEIND results
+DESCRIPTION:Nestle India Limited\nBoard Meeting Intimation\nNotice filed: 2
+ 3-Dec-2026 18:23:57\nSource: NSE board meetings feed\nhttps://nsearchives.
+ nseindia.com/corporate/xbrl/PRIOR_INTIMATION_3034_WebXMLFile_20261223_1823
+ 54409.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_3034_W
+ ebXMLFile_20261223_182354409.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:M_M-20261231@results-calendar

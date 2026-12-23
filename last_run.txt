@@ -1,13 +1,16 @@
-Run at 23-Dec-2026 15:49 IST
+Run at 23-Dec-2026 19:03 IST
 NSE company list: 2659 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 12 notices, 11 matched to an NSE symbol
-NSE announcements feed: 6 notices, 6 matched to an NSE symbol
-Calendar: 16 results dates, 16 of them upcoming; 1 new and 0 moved on this run
-  New:   CAMS 25-Jan-2027
+NSE board meetings feed: 32 notices, 27 matched to an NSE symbol
+NSE announcements feed: 16 notices, 14 matched to an NSE symbol
+Calendar: 20 results dates, 20 of them upcoming; 4 new and 0 moved on this run
+  New:   TCS 12-Jan-2027
+  New:   ICICIGI 13-Jan-2027
+  New:   NAVINFLUOR 28-Jan-2027
+  New:   NESTLEIND 29-Jan-2027
 Notices seen for tracked companies on this run:
   CAMS, meeting 25-Jan-2027 (NSE announcements feed): added or kept
   CAMS, meeting 25-Jan-2027 (NSE board meetings feed): added or kept
@@ -17,3 +20,16 @@ Notices seen for tracked companies on this run:
   DABUR, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
   GMBREW, meeting 12-Jan-2027 (NSE announcements feed): added or kept
   GMBREW, meeting 12-Jan-2027 (NSE board meetings feed): added or kept
+  GMBREW, meeting 12-Jan-2027 (NSE board meetings feed): added or kept
+  ICICIGI, meeting 13-Jan-2027 (NSE announcements feed): added or kept
+  ICICIGI, meeting 13-Jan-2027 (NSE board meetings feed): added or kept
+  ICICIGI, meeting 13-Jan-2027 (NSE board meetings feed): added or kept
+  NAVINFLUOR, meeting 28-Jan-2027 (NSE announcements feed): added or kept
+  NAVINFLUOR, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
+  NAVINFLUOR, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
+  NESTLEIND, meeting 29-Jan-2027 (NSE announcements feed): added or kept
+  NESTLEIND, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
+  NESTLEIND, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
+  TCS, meeting 12-Jan-2027 (NSE announcements feed): added or kept
+  TCS, meeting 12-Jan-2027 (NSE board meetings feed): added or kept
+  TCS, meeting 12-Jan-2027 (NSE board meetings feed): added or kept

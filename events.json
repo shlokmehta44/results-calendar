@@ -96,10 +96,10 @@
    "company": "GM Breweries Limited",
    "date": "2027-01-12",
    "detail": "",
-   "filed": "23-Dec-2026 12:01:38",
+   "filed": "23-Dec-2026 16:03:07",
    "first_seen": "20261223T074222Z",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_806_WebXMLFile_20261223_120136854.xml",
-   "purpose": "Board Meeting Intimation",
+   "link": "https://nsearchives.nseindia.com/corporate/sab65d_23122026160218_Notice_Board_Meeting.pdf",
+   "purpose": "Financial Results",
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "GMBREW"
@@ -156,6 +156,19 @@
    "source": "NSE board meetings feed",
    "symbol": "ICICIBANK"
   },
+  "ICICIGI|2026-12-31": {
+   "changed": "20261223T133353Z",
+   "company": "ICICI Lombard General Insurance Company Limited",
+   "date": "2027-01-13",
+   "detail": "",
+   "filed": "23-Dec-2026 16:26:18",
+   "first_seen": "20261223T133353Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15479_WebXMLFile_20261223_162616841.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ICICIGI"
+  },
   "INDUSINDBK|2026-12-31": {
    "changed": "20261222T133440Z",
    "company": "IndusInd Bank Limited",
@@ -194,6 +207,45 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "M&M"
+  },
+  "NAVINFLUOR|2026-12-31": {
+   "changed": "20261223T133353Z",
+   "company": "Navin Fluorine International Limited",
+   "date": "2027-01-28",
+   "detail": "",
+   "filed": "23-Dec-2026 17:32:04",
+   "first_seen": "20261223T133353Z",
+   "link": "https://nsearchives.nseindia.com/corporate/NAVINFLUOR_23122026173114_BoardMeetingIntimationDec2026.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "NAVINFLUOR"
+  },
+  "NESTLEIND|2026-12-31": {
+   "changed": "20261223T133353Z",
+   "company": "Nestle India Limited",
+   "date": "2027-01-29",
+   "detail": "",
+   "filed": "23-Dec-2026 18:23:57",
+   "first_seen": "20261223T133353Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_3034_WebXMLFile_20261223_182354409.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "NESTLEIND"
+  },
+  "TCS|2026-12-31": {
+   "changed": "20261223T133353Z",
+   "company": "Tata Consultancy Services Limited",
+   "date": "2027-01-12",
+   "detail": "",
+   "filed": "23-Dec-2026 17:20:06",
+   "first_seen": "20261223T133353Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2212_WebXMLFile_20261223_172003476.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "TCS"
   },
   "ULTRACEMCO|2026-12-31": {
    "changed": "20261220T131659Z",
@@ -834,7 +886,124 @@
    "source": "NSE announcements feed",
    "symbol": "CAMS",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "NESTLEIND",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Financial Results",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "NESTLEIND",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Financial Results",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "NAVINFLUOR",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "TCS",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "NAVINFLUOR",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "Financial Results/Dividend",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "TCS",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-13",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ICICIGI",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-13",
+   "purpose": "Financial Results",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ICICIGI",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "Financial Results",
+   "seen": "20261223T133353Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GMBREW",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "NESTLE INDIA LIMITED has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and ",
+   "seen": "20261223T133353Z",
+   "source": "NSE announcements feed",
+   "symbol": "NESTLEIND",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-12",
+   "purpose": "TATA CONSULTANCY SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to consider an",
+   "seen": "20261223T133353Z",
+   "source": "NSE announcements feed",
+   "symbol": "TCS",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Navin Fluorine International Ltd has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia c",
+   "seen": "20261223T133353Z",
+   "source": "NSE announcements feed",
+   "symbol": "NAVINFLUOR",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-13",
+   "purpose": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Board Meeting to be held on 13-Jan-2027 ",
+   "seen": "20261223T133353Z",
+   "source": "NSE announcements feed",
+   "symbol": "ICICIGI",
+   "why": "results meeting"
   }
  ],
- "updated": "20261223T101907Z"
+ "updated": "20261223T133353Z"
 }
