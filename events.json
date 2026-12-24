@@ -169,6 +169,19 @@
    "source": "NSE board meetings feed",
    "symbol": "ICICIGI"
   },
+  "ICICILIFE|2026-12-31": {
+   "changed": "20261224T074225Z",
+   "company": "ICICI Life Insurance Limited",
+   "date": "2027-01-13",
+   "detail": "",
+   "filed": "24-Dec-2026 12:54:45",
+   "first_seen": "20261224T074225Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_14257_WebXMLFile_20261224_125443576.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ICICILIFE"
+  },
   "INDUSINDBK|2026-12-31": {
    "changed": "20261222T133440Z",
    "company": "IndusInd Bank Limited",
@@ -1003,7 +1016,25 @@
    "source": "NSE announcements feed",
    "symbol": "ICICIGI",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-13",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261224T074225Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ICICILIFE",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-13",
+   "purpose": "ICICI LIFE INSURANCE LIMITED has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consi",
+   "seen": "20261224T074225Z",
+   "source": "NSE announcements feed",
+   "symbol": "ICICILIFE",
+   "why": "results meeting"
   }
  ],
- "updated": "20261224T042446Z"
+ "updated": "20261224T074225Z"
 }
