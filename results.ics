@@ -74,14 +74,14 @@ DTSTAMP:20261224T074225Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:ICICILIFE results
-DESCRIPTION:ICICI Life Insurance Limited\nBoard Meeting Intimation\nNotice 
- filed: 24-Dec-2026 12:54:45\nSource: NSE board meetings feed\nhttps://nsea
- rchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_14257_WebXMLFile_2026
- 1224_125443576.xml
+DESCRIPTION:ICICI Life Insurance Limited\nFinancial Results\nNotice filed: 
+ 24-Dec-2026 13:22:17\nSource: NSE board meetings feed\nhttps://nsearchives
+ .nseindia.com/corporate/ICICIPRULI_24122026132058_SE_intimation_for_BM_and
+ _Window_closure.pdf
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_14257_
- WebXMLFile_20261224_125443576.xml
+URL:https://nsearchives.nseindia.com/corporate/ICICIPRULI_24122026132058_SE
+ _intimation_for_BM_and_Window_closure.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:INFY-20261231@results-calendar
@@ -94,6 +94,21 @@ DESCRIPTION:Infosys Limited\nFinancial Results\nInfosys notice filed 15 Dec
  ce: Company notice (added by Claude)
 SEQUENCE:0
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:HDFCAMC-20261231@results-calendar
+DTSTAMP:20261224T101818Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:HDFCAMC results
+DESCRIPTION:HDFC Asset Management Company Limited\nBoard Meeting Intimation
+ \nNotice filed: 24-Dec-2026 15:22:34\nSource: NSE board meetings feed\nhtt
+ ps://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_16513_WebXML
+ File_20261224_152232001.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_16513_
+ WebXMLFile_20261224_152232001.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:AXISBANK-20261231@results-calendar
@@ -165,6 +180,21 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_251_We
  bXMLFile_20261222_175948325.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:MANKIND-20261231@results-calendar
+DTSTAMP:20261224T101818Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:MANKIND results
+DESCRIPTION:Mankind Pharma Limited\nBoard Meeting Intimation\nNotice filed:
+  24-Dec-2026 13:30:15\nSource: NSE board meetings feed\nhttps://nsearchive
+ s.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_21117_WebXMLFile_20261224_1
+ 33013434.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_21117_
+ WebXMLFile_20261224_133013434.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:CIPLA-20261231@results-calendar
