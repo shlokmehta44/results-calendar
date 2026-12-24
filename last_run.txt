@@ -1,21 +1,27 @@
-Run at 24-Dec-2026 15:48 IST
+Run at 24-Dec-2026 19:02 IST
 NSE company list: 2663 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 10 notices, 8 matched to an NSE symbol
-NSE announcements feed: 6 notices, 4 matched to an NSE symbol
-Calendar: 23 results dates, 23 of them upcoming; 2 new and 0 moved on this run
-  New:   HDFCAMC 14-Jan-2027
-  New:   MANKIND 21-Jan-2027
+NSE board meetings feed: 31 notices, 27 matched to an NSE symbol
+NSE announcements feed: 16 notices, 14 matched to an NSE symbol
+Calendar: 25 results dates, 25 of them upcoming; 2 new and 0 moved on this run
+  New:   ANGELONE 14-Jan-2027
+  New:   KOTAKBANK 23-Jan-2027
 Notices seen for tracked companies on this run:
+  ANGELONE, meeting 14-Jan-2027 (NSE announcements feed): added or kept
+  ANGELONE, meeting 14-Jan-2027 (NSE board meetings feed): added or kept
+  ANGELONE, meeting 14-Jan-2027 (NSE board meetings feed): added or kept
   HDFCAMC, meeting 14-Jan-2027 (NSE announcements feed): added or kept
   HDFCAMC, meeting 14-Jan-2027 (NSE board meetings feed): added or kept
   HDFCAMC, meeting 14-Jan-2027 (NSE board meetings feed): added or kept
   ICICILIFE, meeting 13-Jan-2027 (NSE announcements feed): added or kept
   ICICILIFE, meeting 13-Jan-2027 (NSE board meetings feed): added or kept
   ICICILIFE, meeting 13-Jan-2027 (NSE board meetings feed): added or kept
+  KOTAKBANK, meeting 23-Jan-2027 (NSE announcements feed): added or kept
+  KOTAKBANK, meeting 23-Jan-2027 (NSE board meetings feed): added or kept
+  KOTAKBANK, meeting 23-Jan-2027 (NSE board meetings feed): added or kept
   MANKIND, meeting 21-Jan-2027 (NSE announcements feed): added or kept
   MANKIND, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
   MANKIND, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
