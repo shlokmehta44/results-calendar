@@ -1203,7 +1203,16 @@
    "source": "NSE announcements feed",
    "symbol": "ANGELONE",
    "why": "results meeting"
+  },
+  {
+   "accepted": false,
+   "date": "2026-12-30",
+   "purpose": "Fund Raising",
+   "seen": "20261227T100845Z",
+   "source": "NSE board meetings feed",
+   "symbol": "YESBANK",
+   "why": "not a results meeting (Fund Raising)"
   }
  ],
- "updated": "20261227T073210Z"
+ "updated": "20261227T100845Z"
 }
