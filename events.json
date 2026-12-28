@@ -273,6 +273,19 @@
    "source": "NSE board meetings feed",
    "symbol": "MANKIND"
   },
+  "MFSL|2026-12-31": {
+   "changed": "20261228T075719Z",
+   "company": "Max Financial Services Limited",
+   "date": "2027-02-10",
+   "detail": "",
+   "filed": "28-Dec-2026 12:14:41",
+   "first_seen": "20261228T075719Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1193_WebXMLFile_20261228_121438819.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "MFSL"
+  },
   "NAVINFLUOR|2026-12-31": {
    "changed": "20261223T133353Z",
    "company": "Navin Fluorine International Limited",
@@ -1212,7 +1225,34 @@
    "source": "NSE board meetings feed",
    "symbol": "YESBANK",
    "why": "not a results meeting (Fund Raising)"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-10",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261228T075719Z",
+   "source": "NSE board meetings feed",
+   "symbol": "MFSL",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-10",
+   "purpose": "Financial Results",
+   "seen": "20261228T075719Z",
+   "source": "NSE board meetings feed",
+   "symbol": "MFSL",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-10",
+   "purpose": "Max Financial Services Limited has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to inter-alia con",
+   "seen": "20261228T075719Z",
+   "source": "NSE announcements feed",
+   "symbol": "MFSL",
+   "why": "results meeting"
   }
  ],
- "updated": "20261228T043629Z"
+ "updated": "20261228T075719Z"
 }

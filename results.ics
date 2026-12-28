@@ -358,6 +358,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_679_We
  bXMLFile_20261222_133450584.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:MFSL-20261231@results-calendar
+DTSTAMP:20261228T075719Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:MFSL results
+DESCRIPTION:Max Financial Services Limited\nBoard Meeting Intimation\nNotic
+ e filed: 28-Dec-2026 12:14:41\nSource: NSE board meetings feed\nhttps://ns
+ earchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1193_WebXMLFile_202
+ 61228_121438819.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1193_W
+ ebXMLFile_20261228_121438819.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:HINDALCO-20261231@results-calendar
 DTSTAMP:20261222T133440Z
 DTSTART;VALUE=DATE:20270212
