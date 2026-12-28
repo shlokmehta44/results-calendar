@@ -39,6 +39,19 @@
    "source": "NSE board meetings feed",
    "symbol": "BIKAJI"
   },
+  "BLUESTARCO|2026-12-31": {
+   "changed": "20261228T134035Z",
+   "company": "Blue Star Limited",
+   "date": "2027-01-28",
+   "detail": "",
+   "filed": "28-Dec-2026 17:40:42",
+   "first_seen": "20261228T134035Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1898_WebXMLFile_20261228_174040589.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "BLUESTARCO"
+  },
   "CAMS|2026-12-31": {
    "changed": "20261223T101907Z",
    "company": "Computer Age Management Services Limited",
@@ -103,6 +116,19 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "DRREDDY"
+  },
+  "GLOBUSSPR|2026-12-31": {
+   "changed": "20261228T134035Z",
+   "company": "Globus Spirits Limited",
+   "date": "2027-01-21",
+   "detail": "",
+   "filed": "28-Dec-2026 18:13:10",
+   "first_seen": "20261228T134035Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2904_WebXMLFile_20261228_181308403.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "GLOBUSSPR"
   },
   "GMBREW|2026-12-31": {
    "changed": "20261223T074222Z",
@@ -233,6 +259,19 @@
    "sequence": 0,
    "source": "Company notice (added by Claude)",
    "symbol": "INFY"
+  },
+  "KANSAINER|2026-12-31": {
+   "changed": "20261228T134035Z",
+   "company": "Kansai Nerolac Paints Limited",
+   "date": "2027-02-03",
+   "detail": "",
+   "filed": "28-Dec-2026 17:16:58",
+   "first_seen": "20261228T134035Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1149_WebXMLFile_20261228_171656564.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "KANSAINER"
   },
   "KOTAKBANK|2026-12-31": {
    "changed": "20261224T133237Z",
@@ -1270,7 +1309,88 @@
    "source": "NSE announcements feed",
    "symbol": "YESBANK",
    "why": "not a results meeting (YES Bank Limited has informed the Exchange about Board Meeti)"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261228T134035Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GLOBUSSPR",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Financial Results",
+   "seen": "20261228T134035Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GLOBUSSPR",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261228T134035Z",
+   "source": "NSE board meetings feed",
+   "symbol": "BLUESTARCO",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Financial Results",
+   "seen": "20261228T134035Z",
+   "source": "NSE board meetings feed",
+   "symbol": "BLUESTARCO",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-03",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261228T134035Z",
+   "source": "NSE board meetings feed",
+   "symbol": "KANSAINER",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-03",
+   "purpose": "Financial Results",
+   "seen": "20261228T134035Z",
+   "source": "NSE board meetings feed",
+   "symbol": "KANSAINER",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "GLOBUS SPIRITS LIMITED has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider an",
+   "seen": "20261228T134035Z",
+   "source": "NSE announcements feed",
+   "symbol": "GLOBUSSPR",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "BLUE STAR LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and app",
+   "seen": "20261228T134035Z",
+   "source": "NSE announcements feed",
+   "symbol": "BLUESTARCO",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-02-03",
+   "purpose": "KANSAI NEROLAC PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to inter-alia cons",
+   "seen": "20261228T134035Z",
+   "source": "NSE announcements feed",
+   "symbol": "KANSAINER",
+   "why": "results meeting"
   }
  ],
- "updated": "20261228T102550Z"
+ "updated": "20261228T134035Z"
 }

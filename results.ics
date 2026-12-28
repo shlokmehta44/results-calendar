@@ -197,6 +197,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_251_We
  bXMLFile_20261222_175948325.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:GLOBUSSPR-20261231@results-calendar
+DTSTAMP:20261228T134035Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:GLOBUSSPR results
+DESCRIPTION:Globus Spirits Limited\nBoard Meeting Intimation\nNotice filed:
+  28-Dec-2026 18:13:10\nSource: NSE board meetings feed\nhttps://nsearchive
+ s.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2904_WebXMLFile_20261228_18
+ 1308403.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2904_W
+ ebXMLFile_20261228_181308403.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:MANKIND-20261231@results-calendar
 DTSTAMP:20261224T101818Z
 DTSTART;VALUE=DATE:20270121
@@ -298,6 +313,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20521_
  WebXMLFile_20261221_130925165.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:BLUESTARCO-20261231@results-calendar
+DTSTAMP:20261228T134035Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:BLUESTARCO results
+DESCRIPTION:Blue Star Limited\nBoard Meeting Intimation\nNotice filed: 28-D
+ ec-2026 17:40:42\nSource: NSE board meetings feed\nhttps://nsearchives.nse
+ india.com/corporate/xbrl/PRIOR_INTIMATION_1898_WebXMLFile_20261228_1740405
+ 89.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1898_W
+ ebXMLFile_20261228_174040589.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:NAVINFLUOR-20261231@results-calendar
 DTSTAMP:20261223T133353Z
 DTSTART;VALUE=DATE:20270128
@@ -356,6 +386,21 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_679_We
  bXMLFile_20261222_133450584.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:KANSAINER-20261231@results-calendar
+DTSTAMP:20261228T134035Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:KANSAINER results
+DESCRIPTION:Kansai Nerolac Paints Limited\nBoard Meeting Intimation\nNotice
+  filed: 28-Dec-2026 17:16:58\nSource: NSE board meetings feed\nhttps://nse
+ archives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1149_WebXMLFile_2026
+ 1228_171656564.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1149_W
+ ebXMLFile_20261228_171656564.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:MFSL-20261231@results-calendar
