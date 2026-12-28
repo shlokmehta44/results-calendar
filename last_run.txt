@@ -1,14 +1,15 @@
-Run at 28-Dec-2026 13:27 IST
+Run at 28-Dec-2026 15:55 IST
 NSE company list: 2676 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 7 notices, 7 matched to an NSE symbol
-NSE announcements feed: 3 notices, 3 matched to an NSE symbol
-Calendar: 26 results dates, 26 of them upcoming; 1 new and 0 moved on this run
-  New:   MFSL 10-Feb-2027
+NSE board meetings feed: 10 notices, 9 matched to an NSE symbol
+NSE announcements feed: 6 notices, 6 matched to an NSE symbol
+Calendar: 26 results dates, 26 of them upcoming; 0 new and 0 moved on this run
 Notices seen for tracked companies on this run:
   MFSL, meeting 10-Feb-2027 (NSE announcements feed): added or kept
   MFSL, meeting 10-Feb-2027 (NSE board meetings feed): added or kept
   MFSL, meeting 10-Feb-2027 (NSE board meetings feed): added or kept
+  YESBANK, meeting 30-Dec-2026 (NSE announcements feed): skipped, not a results meeting (YES Bank Limited has informed the Exchange about Board Meeti)
+  YESBANK, meeting 30-Dec-2026 (NSE board meetings feed): skipped, same meeting is for something other than results
