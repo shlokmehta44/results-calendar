@@ -1,16 +1,15 @@
-Run at 28-Dec-2026 19:10 IST
+Run at 28-Dec-2026 21:49 IST
 NSE company list: 2676 companies
 F&O list: 218 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 30 notices, 29 matched to an NSE symbol
-NSE announcements feed: 15 notices, 15 matched to an NSE symbol
-Calendar: 29 results dates, 29 of them upcoming; 3 new and 0 moved on this run
-  New:   GLOBUSSPR 21-Jan-2027
-  New:   BLUESTARCO 28-Jan-2027
-  New:   KANSAINER 03-Feb-2027
+NSE board meetings feed: 38 notices, 37 matched to an NSE symbol
+NSE announcements feed: 20 notices, 20 matched to an NSE symbol
+Calendar: 30 results dates, 30 of them upcoming; 1 new and 0 moved on this run
+  New:   ADANIPOWER 20-Jan-2027
 Notices seen for tracked companies on this run:
+  ADANIPOWER, meeting 20-Jan-2027 (NSE board meetings feed): added or kept
   BLUESTARCO, meeting 28-Jan-2027 (NSE announcements feed): added or kept
   BLUESTARCO, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
   BLUESTARCO, meeting 28-Jan-2027 (NSE board meetings feed): added or kept

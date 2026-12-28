@@ -1,5 +1,18 @@
 {
  "events": {
+  "ADANIPOWER|2026-12-31": {
+   "changed": "20261228T161938Z",
+   "company": "Adani Power Limited",
+   "date": "2027-01-20",
+   "detail": "",
+   "filed": "28-Dec-2026 21:13:20",
+   "first_seen": "20261228T161938Z",
+   "link": "https://nsearchives.nseindia.com/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ADANIPOWER"
+  },
   "ANGELONE|2026-12-31": {
    "changed": "20261224T133237Z",
    "company": "Angel One Limited",
@@ -1390,7 +1403,16 @@
    "source": "NSE announcements feed",
    "symbol": "KANSAINER",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-20",
+   "purpose": "Financial Results",
+   "seen": "20261228T161938Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ADANIPOWER",
+   "why": "results meeting"
   }
  ],
- "updated": "20261228T134035Z"
+ "updated": "20261228T161938Z"
 }
