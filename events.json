@@ -273,6 +273,19 @@
    "source": "Company notice (added by Claude)",
    "symbol": "INFY"
   },
+  "JSWSTEEL|2026-12-31": {
+   "changed": "20261229T075013Z",
+   "company": "JSW Steel Limited",
+   "date": "2027-01-29",
+   "detail": "",
+   "filed": "29-Dec-2026 11:28:55",
+   "first_seen": "20261229T075013Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2266_WebXMLFile_20261229_112853174.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "JSWSTEEL"
+  },
   "KANSAINER|2026-12-31": {
    "changed": "20261228T134035Z",
    "company": "Kansai Nerolac Paints Limited",
@@ -1412,7 +1425,34 @@
    "source": "NSE board meetings feed",
    "symbol": "ADANIPOWER",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T075013Z",
+   "source": "NSE board meetings feed",
+   "symbol": "JSWSTEEL",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Financial Results",
+   "seen": "20261229T075013Z",
+   "source": "NSE board meetings feed",
+   "symbol": "JSWSTEEL",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "JSW STEEL LIMITED has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and app",
+   "seen": "20261229T075013Z",
+   "source": "NSE announcements feed",
+   "symbol": "JSWSTEEL",
+   "why": "results meeting"
   }
  ],
- "updated": "20261229T052829Z"
+ "updated": "20261229T075013Z"
 }
