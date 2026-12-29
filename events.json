@@ -1,17 +1,43 @@
 {
  "events": {
+  "ADANIENSOL|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "Adani Energy Solutions Limited",
+   "date": "2027-01-19",
+   "detail": "",
+   "filed": "29-Dec-2026 17:33:26",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_12931_WebXMLFile_20261229_173324814.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ADANIENSOL"
+  },
   "ADANIPOWER|2026-12-31": {
    "changed": "20261228T161938Z",
    "company": "Adani Power Limited",
    "date": "2027-01-20",
    "detail": "",
-   "filed": "29-Dec-2026 15:46:27",
+   "filed": "29-Dec-2026 15:51:50",
    "first_seen": "20261228T161938Z",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_154626911.xml",
-   "purpose": "ADANI POWER LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2027 . |SUBJECT: Board Meeting Intimation",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_155148197.xml",
+   "purpose": "Board Meeting Intimation",
    "sequence": 0,
-   "source": "NSE announcements feed",
+   "source": "NSE board meetings feed",
    "symbol": "ADANIPOWER"
+  },
+  "ANANDRATHI|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "Anand Rathi Wealth Limited",
+   "date": "2027-01-07",
+   "detail": "",
+   "filed": "29-Dec-2026 17:43:30",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_19810_WebXMLFile_20261229_174327836.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ANANDRATHI"
   },
   "ANGELONE|2026-12-31": {
    "changed": "20261224T133237Z",
@@ -130,6 +156,19 @@
    "source": "NSE board meetings feed",
    "symbol": "DRREDDY"
   },
+  "GILLETTE|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "Gillette India Limited",
+   "date": "2027-01-29",
+   "detail": "",
+   "filed": "29-Dec-2026 18:12:58",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/GILLETTE_29122026181221_GILLetter.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "GILLETTE"
+  },
   "GLOBUSSPR|2026-12-31": {
    "changed": "20261228T134035Z",
    "company": "Globus Spirits Limited",
@@ -247,6 +286,19 @@
    "source": "NSE board meetings feed",
    "symbol": "ICICILIFE"
   },
+  "IDFCFIRSTB|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "IDFC First Bank Limited",
+   "date": "2027-01-20",
+   "detail": "",
+   "filed": "29-Dec-2026 16:20:06",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_13160_WebXMLFile_20261229_162003625.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "IDFCFIRSTB"
+  },
   "INDUSINDBK|2026-12-31": {
    "changed": "20261222T133440Z",
    "company": "IndusInd Bank Limited",
@@ -298,6 +350,19 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "KANSAINER"
+  },
+  "KFINTECH|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "Kfin Technologies Limited",
+   "date": "2027-01-28",
+   "detail": "",
+   "filed": "29-Dec-2026 15:51:24",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20641_WebXMLFile_20261229_155122284.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "KFINTECH"
   },
   "KOTAKBANK|2026-12-31": {
    "changed": "20261224T133237Z",
@@ -351,6 +416,32 @@
    "source": "NSE board meetings feed",
    "symbol": "MFSL"
   },
+  "MPHASIS|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "MphasiS Limited",
+   "date": "2027-01-21",
+   "detail": "",
+   "filed": "29-Dec-2026 17:25:57",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1534_WebXMLFile_20261229_172555565.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "MPHASIS"
+  },
+  "NAM-INDIA|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "Nippon Life India Asset Management Limited",
+   "date": "2027-01-19",
+   "detail": "",
+   "filed": "29-Dec-2026 16:21:50",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/RNLAM_29122026162053_SE_intimation.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "NAM-INDIA"
+  },
   "NAVINFLUOR|2026-12-31": {
    "changed": "20261223T133353Z",
    "company": "Navin Fluorine International Limited",
@@ -376,6 +467,19 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "NESTLEIND"
+  },
+  "PGHH|2026-12-31": {
+   "changed": "20261229T133517Z",
+   "company": "Procter & Gamble Hygiene and Health Care Limited",
+   "date": "2027-01-28",
+   "detail": "",
+   "filed": "29-Dec-2026 16:57:49",
+   "first_seen": "20261229T133517Z",
+   "link": "https://nsearchives.nseindia.com/corporate/PGHH_29122026165644_PGHH_IntimationofBM_signed.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "PGHH"
   },
   "TCS|2026-12-31": {
    "changed": "20261223T133353Z",
@@ -1461,7 +1565,232 @@
    "source": "NSE announcements feed",
    "symbol": "ADANIPOWER",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GILLETTE",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "GILLETTE",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-07",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ANANDRATHI",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ADANIENSOL",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "MPHASIS",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ADANIENSOL",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-07",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ANANDRATHI",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "MPHASIS",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "PGHH",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "PGHH",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "NAM-INDIA",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-20",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "IDFCFIRSTB",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "NAM-INDIA",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-20",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "IDFCFIRSTB",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-20",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ADANIPOWER",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "KFINTECH",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "Financial Results",
+   "seen": "20261229T133517Z",
+   "source": "NSE board meetings feed",
+   "symbol": "KFINTECH",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-29",
+   "purpose": "Gillette India Limited has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider an",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "GILLETTE",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-07",
+   "purpose": "ANAND RATHI WEALTH LIMITED has informed the Exchange about Board Meeting to be held on 07-Jan-2027 to inter-alia conside",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "ANANDRATHI",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "ADANI ENERGY SOLUTIONS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia con",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "ADANIENSOL",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-21",
+   "purpose": "MPHASIS LIMITED has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and appro",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "MPHASIS",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "PROCTER & GAMBLE HYGIENE AND HEALTH CARE LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "PGHH",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-20",
+   "purpose": "IDFC FIRST BANK LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider a",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "IDFCFIRSTB",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "NIPPON LIFE INDIA ASSET MANAGEMENT LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to in",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "NAM-INDIA",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-28",
+   "purpose": "KFin Technologies Limited has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider",
+   "seen": "20261229T133517Z",
+   "source": "NSE announcements feed",
+   "symbol": "KFINTECH",
+   "why": "results meeting"
   }
  ],
- "updated": "20261229T102200Z"
+ "updated": "20261229T133517Z"
 }

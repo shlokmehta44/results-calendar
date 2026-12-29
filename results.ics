@@ -10,6 +10,21 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ANANDRATHI-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ANANDRATHI results
+DESCRIPTION:Anand Rathi Wealth Limited\nBoard Meeting Intimation\nNotice fi
+ led: 29-Dec-2026 17:43:30\nSource: NSE board meetings feed\nhttps://nsearc
+ hives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_19810_WebXMLFile_202612
+ 29_174327836.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_19810_
+ WebXMLFile_20261229_174327836.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:GMBREW-20261231@results-calendar
 DTSTAMP:20261223T074222Z
 DTSTART;VALUE=DATE:20270112
@@ -182,22 +197,64 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ADANIENSOL-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:ADANIENSOL results
+DESCRIPTION:Adani Energy Solutions Limited\nBoard Meeting Intimation\nNotic
+ e filed: 29-Dec-2026 17:33:26\nSource: NSE board meetings feed\nhttps://ns
+ earchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_12931_WebXMLFile_20
+ 261229_173324814.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_12931_
+ WebXMLFile_20261229_173324814.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:NAM_INDIA-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:NAM-INDIA results
+DESCRIPTION:Nippon Life India Asset Management Limited\nFinancial Results\n
+ Notice filed: 29-Dec-2026 16:21:50\nSource: NSE board meetings feed\nhttps
+ ://nsearchives.nseindia.com/corporate/RNLAM_29122026162053_SE_intimation.p
+ df
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/RNLAM_29122026162053_SE_inti
+ mation.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:ADANIPOWER-20261231@results-calendar
 DTSTAMP:20261228T161938Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ADANIPOWER results
-DESCRIPTION:Adani Power Limited\nADANI POWER LIMITED has informed the Excha
- nge about Board Meeting to be held on 20-Jan-2027 to inter-alia consider a
- nd approve the Unaudited Financial results of the Company for the Quarterl
- y ended December 2027 . |SUBJECT: Board Meeting Intimation\nNotice filed: 
- 29-Dec-2026 15:46:27\nSource: NSE announcements feed\nhttps://nsearchives.
- nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_15462
- 6911.xml
+DESCRIPTION:Adani Power Limited\nBoard Meeting Intimation\nNotice filed: 29
+ -Dec-2026 15:51:50\nSource: NSE board meetings feed\nhttps://nsearchives.n
+ seindia.com/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_15514
+ 8197.xml
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_We
- bXMLFile_20261229_154626911.xml
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2901_W
+ ebXMLFile_20261229_155148197.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:IDFCFIRSTB-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:IDFCFIRSTB results
+DESCRIPTION:IDFC First Bank Limited\nBoard Meeting Intimation\nNotice filed
+ : 29-Dec-2026 16:20:06\nSource: NSE board meetings feed\nhttps://nsearchiv
+ es.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_13160_WebXMLFile_20261229_
+ 162003625.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_13160_
+ WebXMLFile_20261229_162003625.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:DRREDDY-20261231@results-calendar
@@ -243,6 +300,21 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_21117_
  WebXMLFile_20261224_133013434.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:MPHASIS-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:MPHASIS results
+DESCRIPTION:MphasiS Limited\nBoard Meeting Intimation\nNotice filed: 29-Dec
+ -2026 17:25:57\nSource: NSE board meetings feed\nhttps://nsearchives.nsein
+ dia.com/corporate/xbrl/PRIOR_INTIMATION_1534_WebXMLFile_20261229_172555565
+ .xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1534_W
+ ebXMLFile_20261229_172555565.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:CIPLA-20261231@results-calendar
@@ -346,6 +418,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1898_W
  ebXMLFile_20261228_174040589.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:KFINTECH-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:KFINTECH results
+DESCRIPTION:Kfin Technologies Limited\nBoard Meeting Intimation\nNotice fil
+ ed: 29-Dec-2026 15:51:24\nSource: NSE board meetings feed\nhttps://nsearch
+ ives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20641_WebXMLFile_2026122
+ 9_155122284.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20641_
+ WebXMLFile_20261229_155122284.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:NAVINFLUOR-20261231@results-calendar
 DTSTAMP:20261223T133353Z
 DTSTART;VALUE=DATE:20270128
@@ -361,6 +448,21 @@ URL:https://nsearchives.nseindia.com/corporate/NAVINFLUOR_23122026173114_Bo
  ardMeetingIntimationDec2026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:PGHH-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:PGHH results
+DESCRIPTION:Procter & Gamble Hygiene and Health Care Limited\nFinancial Res
+ ults\nNotice filed: 29-Dec-2026 16:57:49\nSource: NSE board meetings feed\
+ nhttps://nsearchives.nseindia.com/corporate/PGHH_29122026165644_PGHH_Intim
+ ationofBM_signed.pdf
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/PGHH_29122026165644_PGHH_Int
+ imationofBM_signed.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:DABUR-20261231@results-calendar
 DTSTAMP:20261223T074222Z
 DTSTART;VALUE=DATE:20270129
@@ -374,6 +476,20 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_787_We
  bXMLFile_20261223_145102978.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:GILLETTE-20261231@results-calendar
+DTSTAMP:20261229T133517Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GILLETTE results
+DESCRIPTION:Gillette India Limited\nFinancial Results\nNotice filed: 29-Dec
+ -2026 18:12:58\nSource: NSE board meetings feed\nhttps://nsearchives.nsein
+ dia.com/corporate/GILLETTE_29122026181221_GILLetter.pdf
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/GILLETTE_29122026181221_GILL
+ etter.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:JSWSTEEL-20261231@results-calendar
