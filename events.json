@@ -5,12 +5,12 @@
    "company": "Adani Power Limited",
    "date": "2027-01-20",
    "detail": "",
-   "filed": "28-Dec-2026 21:13:20",
+   "filed": "29-Dec-2026 15:46:27",
    "first_seen": "20261228T161938Z",
-   "link": "https://nsearchives.nseindia.com/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf",
-   "purpose": "Financial Results",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_154626911.xml",
+   "purpose": "ADANI POWER LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2027 . |SUBJECT: Board Meeting Intimation",
    "sequence": 0,
-   "source": "NSE board meetings feed",
+   "source": "NSE announcements feed",
    "symbol": "ADANIPOWER"
   },
   "ANGELONE|2026-12-31": {
@@ -1452,7 +1452,16 @@
    "source": "NSE announcements feed",
    "symbol": "JSWSTEEL",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-20",
+   "purpose": "ADANI POWER LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and a",
+   "seen": "20261229T102200Z",
+   "source": "NSE announcements feed",
+   "symbol": "ADANIPOWER",
+   "why": "results meeting"
   }
  ],
- "updated": "20261229T075013Z"
+ "updated": "20261229T102200Z"
 }

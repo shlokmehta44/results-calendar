@@ -187,13 +187,17 @@ DTSTAMP:20261228T161938Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ADANIPOWER results
-DESCRIPTION:Adani Power Limited\nFinancial Results\nNotice filed: 28-Dec-20
- 26 21:13:20\nSource: NSE board meetings feed\nhttps://nsearchives.nseindia
- .com/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf
+DESCRIPTION:Adani Power Limited\nADANI POWER LIMITED has informed the Excha
+ nge about Board Meeting to be held on 20-Jan-2027 to inter-alia consider a
+ nd approve the Unaudited Financial results of the Company for the Quarterl
+ y ended December 2027 . |SUBJECT: Board Meeting Intimation\nNotice filed: 
+ 29-Dec-2026 15:46:27\nSource: NSE announcements feed\nhttps://nsearchives.
+ nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_WebXMLFile_20261229_15462
+ 6911.xml
 SEQUENCE:0
 TRANSP:TRANSPARENT
-URL:https://nsearchives.nseindia.com/corporate/ADANIPOWER_28122026211221_AP
- LQ3BMIntimation28122026.pdf
+URL:https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2901_We
+ bXMLFile_20261229_154626911.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:DRREDDY-20261231@results-calendar
