@@ -565,6 +565,7 @@
   "CROMPTON",
   "CUB",
   "CUMMINSIND",
+  "CUPID",
   "DABUR",
   "DATAPATTNS",
   "DELHIVERY",
@@ -586,9 +587,11 @@
   "GODREJCP",
   "GODREJPROP",
   "GRASIM",
+  "GROWW",
   "GVT&D",
   "HAL",
   "HAVELLS",
+  "HBLENGINE",
   "HCLTECH",
   "HDFCAMC",
   "HDFCBANK",
@@ -610,7 +613,6 @@
   "INDUSINDBK",
   "INDUSTOWER",
   "INFY",
-  "INOXWIND",
   "IOC",
   "IRFC",
   "ITC",
@@ -627,8 +629,10 @@
   "KOTAKBANK",
   "KPITTECH",
   "LAURUSLABS",
+  "LENSKART",
   "LICHSGFIN",
   "LICI",
+  "LLOYDSME",
   "LODHA",
   "LT",
   "LTF",
@@ -706,6 +710,7 @@
   "TATAPOWER",
   "TATASTEEL",
   "TCS",
+  "TDPOWERSYS",
   "TECHM",
   "TIINDIA",
   "TITAN",
@@ -725,6 +730,7 @@
   "VOLTAS",
   "WAAREEENER",
   "WIPRO",
+  "WOCKPHARMA",
   "YESBANK",
   "ZYDUSLIFE"
  ],
@@ -1792,5 +1798,5 @@
    "why": "results meeting"
   }
  ],
- "updated": "20261229T161956Z"
+ "updated": "20261229T192726Z"
 }

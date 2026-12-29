@@ -1,43 +1,9 @@
-Run at 29-Dec-2026 21:49 IST
+Run at 30-Dec-2026 00:57 IST
 NSE company list: 2666 companies
-F&O list: 218 stocks
+F&O list: 224 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 48 notices, 44 matched to an NSE symbol
-NSE announcements feed: 27 notices, 25 matched to an NSE symbol
+NSE board meetings feed: 0 notices, 0 matched to an NSE symbol
+NSE announcements feed: 0 notices, 0 matched to an NSE symbol
 Calendar: 39 results dates, 39 of them upcoming; 0 new and 0 moved on this run
-Notices seen for tracked companies on this run:
-  ADANIENSOL, meeting 19-Jan-2027 (NSE announcements feed): added or kept
-  ADANIENSOL, meeting 19-Jan-2027 (NSE announcements feed): added or kept
-  ADANIENSOL, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
-  ADANIENSOL, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
-  ADANIENSOL, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
-  ADANIPOWER, meeting 20-Jan-2027 (NSE announcements feed): added or kept
-  ADANIPOWER, meeting 20-Jan-2027 (NSE announcements feed): added or kept
-  ADANIPOWER, meeting 20-Jan-2027 (NSE board meetings feed): added or kept
-  ADANIPOWER, meeting 20-Jan-2027 (NSE board meetings feed): added or kept
-  ANANDRATHI, meeting 07-Jan-2027 (NSE announcements feed): added or kept
-  ANANDRATHI, meeting 07-Jan-2027 (NSE board meetings feed): added or kept
-  ANANDRATHI, meeting 07-Jan-2027 (NSE board meetings feed): added or kept
-  GILLETTE, meeting 29-Jan-2027 (NSE announcements feed): added or kept
-  GILLETTE, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
-  GILLETTE, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
-  IDFCFIRSTB, meeting 20-Jan-2027 (NSE announcements feed): added or kept
-  IDFCFIRSTB, meeting 20-Jan-2027 (NSE board meetings feed): added or kept
-  IDFCFIRSTB, meeting 20-Jan-2027 (NSE board meetings feed): added or kept
-  JSWSTEEL, meeting 29-Jan-2027 (NSE announcements feed): added or kept
-  JSWSTEEL, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
-  JSWSTEEL, meeting 29-Jan-2027 (NSE board meetings feed): added or kept
-  KFINTECH, meeting 28-Jan-2027 (NSE announcements feed): added or kept
-  KFINTECH, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
-  KFINTECH, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
-  MPHASIS, meeting 21-Jan-2027 (NSE announcements feed): added or kept
-  MPHASIS, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
-  MPHASIS, meeting 21-Jan-2027 (NSE board meetings feed): added or kept
-  NAM-INDIA, meeting 19-Jan-2027 (NSE announcements feed): added or kept
-  NAM-INDIA, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
-  NAM-INDIA, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
-  PGHH, meeting 28-Jan-2027 (NSE announcements feed): added or kept
-  PGHH, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
-  PGHH, meeting 28-Jan-2027 (NSE board meetings feed): added or kept
