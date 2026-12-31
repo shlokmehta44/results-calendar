@@ -494,6 +494,19 @@
    "source": "NSE board meetings feed",
    "symbol": "TCS"
   },
+  "TECHM|2026-12-31": {
+   "changed": "20261231T101741Z",
+   "company": "Tech Mahindra Limited",
+   "date": "2027-01-14",
+   "detail": "",
+   "filed": "31-Dec-2026 14:03:28",
+   "first_seen": "20261231T101741Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2421_WebXMLFile_20261231_140326206.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "TECHM"
+  },
   "ULTRACEMCO|2026-12-31": {
    "changed": "20261220T131659Z",
    "company": "UltraTech Cement Limited",
@@ -1796,7 +1809,34 @@
    "source": "NSE announcements feed",
    "symbol": "KFINTECH",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-14",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261231T101741Z",
+   "source": "NSE board meetings feed",
+   "symbol": "TECHM",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-14",
+   "purpose": "Financial Results/Other business matters",
+   "seen": "20261231T101741Z",
+   "source": "NSE board meetings feed",
+   "symbol": "TECHM",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-14",
+   "purpose": "TECH MAHINDRA LIMITED has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to consider and approve th",
+   "seen": "20261231T101741Z",
+   "source": "NSE announcements feed",
+   "symbol": "TECHM",
+   "why": "results meeting"
   }
  ],
- "updated": "20261231T074507Z"
+ "updated": "20261231T101741Z"
 }

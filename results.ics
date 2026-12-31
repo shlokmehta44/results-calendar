@@ -141,6 +141,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_16513_
  WebXMLFile_20261224_152232001.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:TECHM-20261231@results-calendar
+DTSTAMP:20261231T101741Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:TECHM results
+DESCRIPTION:Tech Mahindra Limited\nBoard Meeting Intimation\nNotice filed: 
+ 31-Dec-2026 14:03:28\nSource: NSE board meetings feed\nhttps://nsearchives
+ .nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2421_WebXMLFile_20261231_140
+ 326206.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2421_W
+ ebXMLFile_20261231_140326206.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:AXISBANK-20261231@results-calendar
 DTSTAMP:20261222T101901Z
 DTSTART;VALUE=DATE:20270116
