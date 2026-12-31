@@ -156,6 +156,21 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2421_W
  ebXMLFile_20261231_140326206.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:HDFCLIFE-20261231@results-calendar
+DTSTAMP:20261231T133144Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:HDFCLIFE results
+DESCRIPTION:HDFC Life Insurance Company Limited\nBoard Meeting Intimation\n
+ Notice filed: 31-Dec-2026 18:45:06\nSource: NSE board meetings feed\nhttps
+ ://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15574_WebXMLFi
+ le_20261231_184504130.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15574_
+ WebXMLFile_20261231_184504130.xml
+END:VEVENT
+BEGIN:VEVENT
 UID:AXISBANK-20261231@results-calendar
 DTSTAMP:20261222T101901Z
 DTSTART;VALUE=DATE:20270116
@@ -225,6 +240,21 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_12931_
  WebXMLFile_20261229_173324814.xml
+END:VEVENT
+BEGIN:VEVENT
+UID:ASIANPAINT-20261231@results-calendar
+DTSTAMP:20261231T133144Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:ASIANPAINT results
+DESCRIPTION:Asian Paints Limited\nBoard Meeting Intimation\nNotice filed: 3
+ 1-Dec-2026 17:20:43\nSource: NSE board meetings feed\nhttps://nsearchives.
+ nseindia.com/corporate/xbrl/PRIOR_INTIMATION_288_WebXMLFile_20261231_17204
+ 1550.xml
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_288_We
+ bXMLFile_20261231_172041550.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:NAM_INDIA-20261231@results-calendar

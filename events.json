@@ -52,6 +52,19 @@
    "source": "NSE board meetings feed",
    "symbol": "ANGELONE"
   },
+  "ASIANPAINT|2026-12-31": {
+   "changed": "20261231T133144Z",
+   "company": "Asian Paints Limited",
+   "date": "2027-01-19",
+   "detail": "",
+   "filed": "31-Dec-2026 17:20:43",
+   "first_seen": "20261231T133144Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_288_WebXMLFile_20261231_172041550.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "ASIANPAINT"
+  },
   "AXISBANK|2026-12-31": {
    "changed": "20261222T101901Z",
    "company": "Axis Bank Limited",
@@ -233,6 +246,19 @@
    "sequence": 0,
    "source": "NSE board meetings feed",
    "symbol": "HDFCBANK"
+  },
+  "HDFCLIFE|2026-12-31": {
+   "changed": "20261231T133144Z",
+   "company": "HDFC Life Insurance Company Limited",
+   "date": "2027-01-15",
+   "detail": "",
+   "filed": "31-Dec-2026 18:45:06",
+   "first_seen": "20261231T133144Z",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15574_WebXMLFile_20261231_184504130.xml",
+   "purpose": "Board Meeting Intimation",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "HDFCLIFE"
   },
   "HINDALCO|2026-12-31": {
    "changed": "20261222T133440Z",
@@ -1836,7 +1862,61 @@
    "source": "NSE announcements feed",
    "symbol": "TECHM",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-15",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261231T133144Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HDFCLIFE",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-15",
+   "purpose": "Financial Results",
+   "seen": "20261231T133144Z",
+   "source": "NSE board meetings feed",
+   "symbol": "HDFCLIFE",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20261231T133144Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ASIANPAINT",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "Financial Results",
+   "seen": "20261231T133144Z",
+   "source": "NSE board meetings feed",
+   "symbol": "ASIANPAINT",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-15",
+   "purpose": "HDFC Life Insurance Company Limited has informed the Exchange about Board Meeting to be held on 15-Jan-2027 to inter-ali",
+   "seen": "20261231T133144Z",
+   "source": "NSE announcements feed",
+   "symbol": "HDFCLIFE",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-19",
+   "purpose": "ASIAN PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and ",
+   "seen": "20261231T133144Z",
+   "source": "NSE announcements feed",
+   "symbol": "ASIANPAINT",
+   "why": "results meeting"
   }
  ],
- "updated": "20261231T101741Z"
+ "updated": "20261231T133144Z"
 }

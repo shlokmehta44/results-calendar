@@ -1,14 +1,25 @@
-Run at 31-Dec-2026 15:47 IST
+Run at 31-Dec-2026 19:01 IST
 NSE company list: 2670 companies
 F&O list: 224 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 10 notices, 9 matched to an NSE symbol
-NSE announcements feed: 4 notices, 4 matched to an NSE symbol
-Calendar: 40 results dates, 40 of them upcoming; 1 new and 0 moved on this run
-  New:   TECHM 14-Jan-2027
+NSE board meetings feed: 21 notices, 18 matched to an NSE symbol
+NSE announcements feed: 11 notices, 10 matched to an NSE symbol
+Calendar: 42 results dates, 42 of them upcoming; 2 new and 0 moved on this run
+  New:   HDFCLIFE 15-Jan-2027
+  New:   ASIANPAINT 19-Jan-2027
 Notices seen for tracked companies on this run:
+  ASIANPAINT, meeting 19-Jan-2027 (NSE announcements feed): added or kept
+  ASIANPAINT, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
+  ASIANPAINT, meeting 19-Jan-2027 (NSE board meetings feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE announcements feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE announcements feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE announcements feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE board meetings feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE board meetings feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE board meetings feed): added or kept
+  HDFCLIFE, meeting 15-Jan-2027 (NSE board meetings feed): added or kept
   TECHM, meeting 14-Jan-2027 (NSE announcements feed): added or kept
   TECHM, meeting 14-Jan-2027 (NSE board meetings feed): added or kept
   TECHM, meeting 14-Jan-2027 (NSE board meetings feed): added or kept
