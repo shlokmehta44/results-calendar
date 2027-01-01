@@ -1,9 +1,14 @@
-Run at 01-Jan-2027 15:50 IST
+Run at 01-Jan-2027 19:00 IST
 NSE company list: 2669 companies
 F&O list: 224 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 4 notices, 4 matched to an NSE symbol
-NSE announcements feed: 3 notices, 3 matched to an NSE symbol
-Calendar: 42 results dates, 42 of them upcoming; 0 new and 0 moved on this run
+NSE board meetings feed: 14 notices, 14 matched to an NSE symbol
+NSE announcements feed: 9 notices, 9 matched to an NSE symbol
+Calendar: 43 results dates, 43 of them upcoming; 1 new and 0 moved on this run
+  New:   DMART 09-Jan-2027
+Notices seen for tracked companies on this run:
+  DMART, meeting 09-Jan-2027 (NSE announcements feed): added or kept
+  DMART, meeting 09-Jan-2027 (NSE board meetings feed): added or kept
+  DMART, meeting 09-Jan-2027 (NSE board meetings feed): added or kept

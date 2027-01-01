@@ -25,6 +25,20 @@ URL:https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_19810_
  WebXMLFile_20261229_174327836.xml
 END:VEVENT
 BEGIN:VEVENT
+UID:DMART-20261231@results-calendar
+DTSTAMP:20270101T133033Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:DMART results
+DESCRIPTION:Avenue Supermarts Limited\nFinancial Results\nNotice filed: 01-
+ Jan-2027 18:43:39\nSource: NSE board meetings feed\nhttps://nsearchives.ns
+ eindia.com/corporate/DMART_01012027184134_NoticeofBoardMeetingDec2026.pdf
+SEQUENCE:0
+TRANSP:TRANSPARENT
+URL:https://nsearchives.nseindia.com/corporate/DMART_01012027184134_Noticeo
+ fBoardMeetingDec2026.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:GMBREW-20261231@results-calendar
 DTSTAMP:20261223T074222Z
 DTSTART;VALUE=DATE:20270112

@@ -156,6 +156,19 @@
    "source": "NSE board meetings feed",
    "symbol": "DABUR"
   },
+  "DMART|2026-12-31": {
+   "changed": "20270101T133033Z",
+   "company": "Avenue Supermarts Limited",
+   "date": "2027-01-09",
+   "detail": "",
+   "filed": "01-Jan-2027 18:43:39",
+   "first_seen": "20270101T133033Z",
+   "link": "https://nsearchives.nseindia.com/corporate/DMART_01012027184134_NoticeofBoardMeetingDec2026.pdf",
+   "purpose": "Financial Results",
+   "sequence": 0,
+   "source": "NSE board meetings feed",
+   "symbol": "DMART"
+  },
   "DRREDDY|2026-12-31": {
    "changed": "20261222T133440Z",
    "company": "Dr. Reddy's Laboratories Limited",
@@ -1916,7 +1929,34 @@
    "source": "NSE announcements feed",
    "symbol": "ASIANPAINT",
    "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-09",
+   "purpose": "Financial Results",
+   "seen": "20270101T133033Z",
+   "source": "NSE board meetings feed",
+   "symbol": "DMART",
+   "why": "results meeting"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-09",
+   "purpose": "Board Meeting Intimation",
+   "seen": "20270101T133033Z",
+   "source": "NSE board meetings feed",
+   "symbol": "DMART",
+   "why": "board meeting in results season"
+  },
+  {
+   "accepted": true,
+   "date": "2027-01-09",
+   "purpose": "AVENUE SUPERMARTS LIMITED has informed the Exchange about Board Meeting to be held on 09-Jan-2027 to inter-alia consider",
+   "seen": "20270101T133033Z",
+   "source": "NSE announcements feed",
+   "symbol": "DMART",
+   "why": "results meeting"
   }
  ],
- "updated": "20270101T102003Z"
+ "updated": "20270101T133033Z"
 }
