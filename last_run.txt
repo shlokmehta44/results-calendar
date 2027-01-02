@@ -1,4 +1,4 @@
-Run at 02-Jan-2027 03:34 IST
+Run at 02-Jan-2027 07:04 IST
 NSE company list: 2669 companies
 F&O list: 224 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
