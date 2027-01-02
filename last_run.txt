@@ -1,9 +1,9 @@
-Run at 02-Jan-2027 13:01 IST
+Run at 02-Jan-2027 15:36 IST
 NSE company list: 2669 companies
 F&O list: 224 stocks
 BSE results calendar: failed (HTTP Error 403: Forbidden)
 NSE event calendar: failed (HTTP Error 403: Forbidden)
 NSE board meetings: failed (skipped, NSE website not reachable: HTTP Error 403: Forbidden)
-NSE board meetings feed: 4 notices, 4 matched to an NSE symbol
-NSE announcements feed: 3 notices, 3 matched to an NSE symbol
+NSE board meetings feed: 8 notices, 8 matched to an NSE symbol
+NSE announcements feed: 6 notices, 6 matched to an NSE symbol
 Calendar: 43 results dates, 43 of them upcoming; 0 new and 0 moved on this run
